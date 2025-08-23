@@ -27,8 +27,8 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🎵 Music enthusiast
 
 ## <b>✨How to reach me </b>  
-[<img width="87" height="28" alt="image" src="https://github.com/user-attachments/assets/ebc6251d-eb1c-406b-beb6-bfe5421bb94c" />](mailto:ksshankar171@gmail.com)&nbsp;&nbsp;&nbsp;&nbsp; 
-[<img width="91" height="28" alt="image" src="https://github.com/user-attachments/assets/423e7cfd-2cb3-4ca9-8c64-93811fb7c1bc" />](www.linkedin.com/in/subash-shankar-k)
+[<img width="87" height="28" alt="image" src="https://github.com/user-attachments/assets/5bb20308-44a3-4717-ad82-9ad93059e3f6" />](mailto:ksshankar171@gmail.com)&nbsp;&nbsp;&nbsp;&nbsp; 
+[<img width="91" height="28" alt="image" src="https://github.com/user-attachments/assets/27ad6697-0e25-4716-b485-8161b1dd17d9" />](www.linkedin.com/in/subash-shankar-k)
 
 
                                                                                      
