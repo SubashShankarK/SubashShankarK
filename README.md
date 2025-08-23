@@ -13,9 +13,9 @@
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;📊 BI Tools: Tableau, Power BI, Excel  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🔄 ETL Development & Data Transformation  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🏗️ Data Warehousing & Data Modeling  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 Big Data Technologies: Spark, Hadoop Basics  
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌐 Big Data Technologies: Spark, Hadoop  
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🗃️ NoSQL (Basics)  
-   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🧑‍💻 Version Control (Git)
+   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🧑‍💻 Version Control (Jira, Git)
        
 
 ## <b>🦄 While I am not doing Data Analysis 😉</b>    
